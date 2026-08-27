@@ -1,0 +1,31 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Vaishnavi",
+      "phone": "9876543210",
+      "email": "vaish@gmail.com",
+      "age": 19,
+      "class": "BCA",
+      "grade": "A",
+      "image": "https://img.magnific.com/free-photo/young-student-woman-wearing-denim-jacket-eyeglasses-holding-colorful-folders-showing-thumb-up-pink_176532-13861.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Rahul",
+      "phone": "9999999999",
+      "email": "rahul@gmail.com",
+      "age": 20,
+      "class": "BCA",
+      "grade": "B",
+      "image": "https://img.magnific.com/free-photo/young-woman-attend-courses-girl-student-studying-holding-notebooks-showing-thumb-up-approval-recommending-company-standing-blue-background_1258-70145.jpg?semt=ais_hybrid&w=740&q=80"
+    }
+  ],
+
+  "users":[
+    {
+      "email":"admin@gmail.com",
+      "password":"123456"
+    }
+  ]
+}
